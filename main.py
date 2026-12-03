@@ -32,6 +32,18 @@
 # Scene 1: The Forest
 
 # Description: The path splits in two. It is quiet and foggy...
+print("You are standing in a foggy forest. The path splits in two directions.")
+print("A. Go left")
+print("B. Go right")
+
+choice1 = input("Do you want to go left or right? (Type A or B): ")
+
+if choice1.lower() == "a":
+    print("A monster appears! You lose some health.")
+elif choice1.lower() == "b":
+    print("You find a treasure chest! You gain an item.")
+else:
+    print("Invalid choice. Please try again.")
 
 # Choices: go left or go right
 
